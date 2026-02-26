@@ -5,7 +5,7 @@
 </p>
 
 <h1>osTicket Post-Installation Setup</h1>
-This tutorial showcases post installation setup of osTicket. Managing users, roles, departments, and team configuration within the open-source help desk ticketing system osTicket.<br />
+This tutorial demonstraites the critical phase in post installation setup, making the system fully functional. Structuring and optimising the intended users, roles, departments, and team configuration within the open-source help desk ticketing system osTicket.<br />
 
 
 <h2>Environments and Technologies Used</h2>
@@ -20,7 +20,7 @@ This tutorial showcases post installation setup of osTicket. Managing users, rol
 
 <h2>Configuration</h2>
 
-- Accessing the Admin panel
+- Accessing the Admin Panel
 - configuring Roles/departments/teams
 - Granting access for ticket creation/read-write
 - Configuring SLA/help topics
@@ -31,6 +31,7 @@ This tutorial showcases post installation setup of osTicket. Managing users, rol
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
+   All configurations are done through the Admin Panel, not the Agent Panel.
 Configure Roles (for grouping permissions)
 Admin Panel -> Agents -> Roles
 Supreme Admin
