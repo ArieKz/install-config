@@ -44,9 +44,8 @@ Creating the necessary Departments, unique and essential for your businesses. Na
 <br />
 
 <p>
-
-</p>
 <img width="1512" height="982" alt="Configure teams, Admin Panel, agents, teams(pull agents from different departments) Online Banking" src="https://github.com/user-attachments/assets/6e43a642-e435-47fb-b20b-5df42eefe84f" />
+</p>
 <p>
 Configure Teams
 Admin Panel -> Agents -> Teams (Pull Agents from different Departments)
@@ -95,9 +94,7 @@ In the administration panel we navigate to Manage and SLA. Here we can set the S
 <img width="1512" height="982" alt="Sev-B- Grace Period: 4 hours, Schedule: 24:7 " src="https://github.com/user-attachments/assets/95cbbdcf-067c-4faf-9ade-ec77116d78d0" />
 </p>
 <p>
-Configure SLA
-Admin Panel -> Manage -> SLA
-Sev-B (Grace Period: 4 hours, Schedule: 24/7)
+Configureation for SEV- B pertains to moderate business impact, where business are experiencing sevice inturuptions but there are some workarounds allowing for business to continue with loss of functioning. For this SLA we set the name as SEV- B, the status as ACTIVE, grace period as FOUR hour, and schedule still set as 24/7.  
 </p>
 <br />
 
