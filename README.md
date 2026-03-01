@@ -39,32 +39,18 @@ All configurations are done through the Admin Panel. Once inside the Admin Panel
 <img width="1512" height="982" alt="Create department for SysAdmins" src="https://github.com/user-attachments/assets/a9c1c7bf-3793-492a-be09-8ed737550170" />
 </p>
 <p>
-Creating the necessary Departments unique and essential for your businesses, navigate within the Admin Panel to the Agent Tab, and then Departments. Here we can create Departments for SysAdmin, Users, and any specialty departments represented in the company to add users to. This helps to easly to organise employees 
-Configure Departments (Ticket Visibility, Help Desk vs SysAdmins, vs Networking)
-Admin Panel -> Agents -> Departments
-SysAdmins
-
+Creating the necessary Departments, unique and essential for your businesses. Navigate within the Admin Panel to the Agent Tab, and then Departments. Here we can ticket visibility, by createing different Departments for SysAdmin, Help Desk, and any specialty departments like networking departments that may be represented within the company. This configuration stage helps to easly create and organise deparments with preset perrmissions.
 </p>
 <br />
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+
 </p>
+<img width="1512" height="982" alt="Configure teams, Admin Panel, agents, teams(pull agents from different departments) Online Banking" src="https://github.com/user-attachments/assets/6e43a642-e435-47fb-b20b-5df42eefe84f" />
 <p>
 Configure Teams
 Admin Panel -> Agents -> Teams (Pull Agents from different Departments)
 Online Banking
-</p>
-<br />
-
-<p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-</p>
-<p>
-Allow anyone to create tickets
-Admin Panel -> Settings -> User Settings (UNCHECK: unregistered users can create tickets)
-Registration Required: Require registration and login to create tickets 
-
 </p>
 <br />
 
