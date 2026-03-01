@@ -78,7 +78,7 @@ In the access panel we can adjust the selct department that the user is associat
 <img width="1512" height="982" alt="Set in the online Banking department" src="https://github.com/user-attachments/assets/c38bf537-d1c2-4060-96eb-57422bb91202" />
 </p>
 <p>
-In the teams tab agents can be pulled from departments to be organised within a specifuc set of employees who can focus on tasks assigned to that speci team also granting them pred configured specifications for that team. Jane was added to the online banking team, John was added to the support team.
+In the teams tab agents can be pulled from different departments and organised by assigning them to available teams. These employees are able to access and focus on designated tasks assigned to that team, based off of the previously configured access and specifications set during earlier configuration. Jane was added to the online banking team, John was added to the support team.
 </p>
 <br />
 
@@ -86,9 +86,8 @@ In the teams tab agents can be pulled from departments to be organised within a 
 <img width="1512" height="982" alt="Configure SLA-Sev-A-Grace Period: 1 hour-Schedule: 24:7" src="https://github.com/user-attachments/assets/8c638476-fffe-47dd-a453-3aac7d494c6c" />
 </p>
 <p>
-Configure SLA
-Admin Panel -> Manage -> SLA
-Sev-A (Grace Period: 1 hour, Schedule: 24/7)
+Configure SLA allows for the ticket to be organised based off of a businesses pre detrermined emergemcy levels. For Sev-A the ticket is a top priority for accessing and troubleshooting. anything that can impact a companies ability to function, such as loss of access to pertanint systems or services are down, requiring an immediate 24x7 response.
+In the administration panel we navigate to Manage and SLA. Here we can set the SLA name as SEV- A, the status as ACTIVE, grace period as ONE hour, and schedule as 24/7.  
 </p>
 <br />
 
