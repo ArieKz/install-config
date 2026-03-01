@@ -55,9 +55,10 @@ Online Banking
 <br />
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img width="1512" height="982" alt="Creating new Agent" src="https://github.com/user-attachments/assets/0b854ffc-c7ea-4024-a145-ae196b9d2c05" />
 </p>
 <p>
+within the Aadministration pannel we can set up agents accounts, defining settings in the agent dashboard adressing specifications in the account, access, permissions, and teams tabs. I set two user profies, one for a System administrator with full access permissions, and another for a help desk employee with restrricted permissions to see how read/write access would change the page layout and accessability of ftickets during the sessions. To do this I navigated to the account tab, giving the necessary personal information for the employees including their name, email, phone number, and username for login credentials.  
 Configure Agents (workers)
 Admin Panel -> Agents -> Add New
 Jane (Dept: SysAdmins)
@@ -66,15 +67,48 @@ John (Dept: Support)
 <br />
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img width="1512" height="982" alt="SetJane-SystAdmin-SupremeAdmin access" src="https://github.com/user-attachments/assets/91f4fcfc-63a6-497e-8659-08ff6accad3c" />
+</p>
+<p>
+In the access panel we can adjust the selct department that the user is associated with granting them permissions periously set when establishing the depatements permisssions. Agnet Jane was assigned with the SystemAdmins Department, and set to have full permission wiht the supreme admin access. John was granted limited access with a suport role, and restriceted access allowing for view only permissions.  
+</p>
+<br />
+
+<p>
+<img width="1512" height="982" alt="Set in the online Banking department" src="https://github.com/user-attachments/assets/c38bf537-d1c2-4060-96eb-57422bb91202" />
+</p>
+<p>
+In the teams tab agents can be pulled from departments to be organised within a specifuc set of employees who can focus on tasks assigned to that speci team also granting them pred configured specifications for that team. Jane was added to the online banking team, John was added to the support team.
+</p>
+<br />
+
+<p>
+<img width="1512" height="982" alt="Configure SLA-Sev-A-Grace Period: 1 hour-Schedule: 24:7" src="https://github.com/user-attachments/assets/8c638476-fffe-47dd-a453-3aac7d494c6c" />
 </p>
 <p>
 Configure SLA
 Admin Panel -> Manage -> SLA
 Sev-A (Grace Period: 1 hour, Schedule: 24/7)
-Sev-B (Grace Period: 4 hours, Schedule: 24/7)
-Sev-C (Grace Period: 8 hours, Business Hours)
+</p>
+<br />
 
+<p>
+<img width="1512" height="982" alt="Sev-B- Grace Period: 4 hours, Schedule: 24:7 " src="https://github.com/user-attachments/assets/95cbbdcf-067c-4faf-9ade-ec77116d78d0" />
+</p>
+<p>
+Configure SLA
+Admin Panel -> Manage -> SLA
+Sev-B (Grace Period: 4 hours, Schedule: 24/7)
+</p>
+<br />
+
+<p>
+<img width="1512" height="982" alt="Sev-C-Grace Period: 8 hours, Business Hours" src="https://github.com/user-attachments/assets/ef66cabe-9040-46c6-8228-60d3b7ae0fbd" />
+</p>
+<p>
+Configure SLA
+Admin Panel -> Manage -> SLA
+Sev-C (Grace Period: 8 hours, Business Hours)
 </p>
 <br />
 
