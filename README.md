@@ -86,7 +86,7 @@ In the teams tab agents can be pulled from different departments and organised b
 </p>
 <p>
 Configure SLA allows for the ticket to be organised based off of a businesses pre detrermined emergemcy levels. For Sev-A the ticket is a top priority for accessing and troubleshooting. anything that can impact a companies ability to function, such as loss of access to pertanint systems or services are down, requiring an immediate 24x7 response.
-In the administration panel we navigate to Manage and SLA. Here we can set the SLA name as SEV- A, the status as ACTIVE, grace period as ONE hour, and schedule as 24/7.  
+In the administration panel we navigate to Manage and SLA. Here we can set the SLA name as SEV- A, the status as ACTIVE, grace period as 1 hour, and schedule as 24/7. 
 </p>
 <br />
 
@@ -94,7 +94,7 @@ In the administration panel we navigate to Manage and SLA. Here we can set the S
 <img width="1512" height="982" alt="Sev-B- Grace Period: 4 hours, Schedule: 24:7 " src="https://github.com/user-attachments/assets/95cbbdcf-067c-4faf-9ade-ec77116d78d0" />
 </p>
 <p>
-Configureation for SEV- B pertains to moderate business impact, where business are experiencing sevice inturuptions but there are some workarounds allowing for business to continue with loss of functioning. For this SLA we set the name as SEV- B, the status as ACTIVE, grace period as FOUR hour, and schedule still set as 24/7.  
+Configureation for SEV- B pertains to moderate business impact, where business are experiencing sevice inturuptions but there are some workarounds allowing for business to continue with loss of functioning. For this SLA we set the name as SEV- B, the status as ACTIVE, grace period as 4 hour, and schedule still set as 24/7.  
 </p>
 <br />
 
@@ -102,7 +102,11 @@ Configureation for SEV- B pertains to moderate business impact, where business a
 <img width="1512" height="982" alt="Sev-C-Grace Period: 8 hours, Business Hours" src="https://github.com/user-attachments/assets/ef66cabe-9040-46c6-8228-60d3b7ae0fbd" />
 </p>
 <p>
-Configure SLA
+Configurearion for SEV_C is a low level priority seen as having a low-impact issue with minimal business disruption, typically addressed during local business hours and may take several days to resolve. We set the name as SEV- C, the status as ACTIVE, grace period as 8 hour, and schedule set at Monday-friday 8am-5pm Business Hours.
+Reddit
+Reddit
+ +2
+
 Admin Panel -> Manage -> SLA
 Sev-C (Grace Period: 8 hours, Business Hours)
 </p>
