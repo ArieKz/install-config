@@ -25,7 +25,7 @@ This tutorial demonstrates the critical phase in post-installation setup, making
 - Granting access for Ticket Creation/Read-Write
 - Configuring SLA/Help Topics
 
-<h2>Lifecycle Stages</h2>
+<h2>Configuration Stages</h2>
 
 <p>
 <img width="1512" height="982" alt="Adding Role" src="https://github.com/user-attachments/assets/7c34195f-8bf2-4ff7-81f2-5021c434b1dc" />
