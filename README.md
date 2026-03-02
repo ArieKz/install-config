@@ -5,7 +5,8 @@
 </p>
 
 <h1>osTicket Post-Installation Setup</h1>
-This tutorial demonstrates the critical phase in post-installation setup, making the system fully functional. This is where the internal structuring and optimisation of the system is designed by configuring the intended users, roles, departments, and team configuration within the open-source help desk ticketing system osTicket.<br />
+This tutorial demonstrates the critical phase in post-installation setup, making the system fully functional. This is where the internal structuring and optimisation of the system is designed by configuring the intended users, roles, departments, and team configuration within the open-source help desk ticketing system osTicket.
+<br />
 
 
 <h2>Environments and Technologies Used</h2>
@@ -31,8 +32,9 @@ This tutorial demonstrates the critical phase in post-installation setup, making
 <img width="1512" height="982" alt="Adding Role" src="https://github.com/user-attachments/assets/7c34195f-8bf2-4ff7-81f2-5021c434b1dc" />
 </p>
 <p>
+ Access Control: This stage involves setting up "access masks" (departments) to control which staff can view specific tickets. This should be done before creating users or tickets to ensure secure access
  Roles: Defining specific permissions (e.g., ability to delete or transfer tickets) granted to agents within their departments.
- Roles: Defining what actions agents can take (e.g., "Supervisor" or "View Only").
+ Roles: Defining what actions agents can take (e.g., "Supervisor" or "View Only").defines what agents can do).
 
 All configurations are done through the Admin Panel, then navigating to the Agents, Roles, then add a new Configuration where you can define specifi permisions and actions that agents can take. In this lab i created a master Role called Supreme Admin, which I granted accessibility permissions set for all tasks.
 </p>
@@ -43,7 +45,7 @@ All configurations are done through the Admin Panel, then navigating to the Agen
 </p>
 <p>
 Departments: Categorizing tickets and setting access masks for staff members.
-Departments: Categorizing incoming tickets to control staff access.
+Departments: Categorizing incoming tickets to control staff access. Departments (to restrict staff access).
 
 Creating the necessary Departments, unique and essential for your businesses. Navigate within the Admin Panel to the Agent Tab, and then Departments. Here we can ticket visibility, by createing different Departments for SysAdmin, Help Desk, and any specialty departments like networking departments that may be represented within the company. This configuration stage helps to easly create and organise deparments with preset perrmissions.
 </p>
@@ -66,7 +68,7 @@ Online Banking
 <img width="1512" height="982" alt="Creating new Agent" src="https://github.com/user-attachments/assets/0b854ffc-c7ea-4024-a145-ae196b9d2c05" />
 </p>
 <p>
-(Agents: Adding staff members, assigning them to departments, and defining their roles. ) Agents: Adding staff members, assigning them to departments, and defining their roles.
+assigning roles and departments to agents (Agents: Adding staff members, assigning them to departments, and defining their roles. ) Agents: Adding staff members, assigning them to departments, and defining their roles.
 
  within the Aadministration pannel we can set up agents accounts, defining settings in the agent dashboard adressing specifications in the account, access, permissions, and teams tabs. I set two user profies, one for a System administrator with full access permissions, and another for a help desk employee with restrricted permissions to see how read/write access would change the page layout and accessability of ftickets during the sessions. To do this I navigated to the account tab, giving the necessary personal information for the employees including their name, email, phone number, and username for login credentials.  
 Configure Agents (workers)
@@ -152,8 +154,10 @@ Other
 </p>
 <br /># Configuration Stages
 
-Access Control: This stage involves setting up "access masks" (departments) to control which staff can view specific tickets.
 
+
+to ensure the system is ready to receive and process user
+Uncheck "Registration Required" to allow unregistered users to submit tickets.
 Users (Customers): Setting up the customer directory, allowing registration, or importing user data.
 
 Users (Customers): Configuring how end-users or clients can register and interact with the system.
