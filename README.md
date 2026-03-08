@@ -72,13 +72,7 @@ Example of one user structure to grant access that was periously set while build
 <img width="1512" height="982" alt="Configure users(customers) agentPane-users-addNew- Karen-Ken" src="https://github.com/user-attachments/assets/66dea712-ea26-48b8-9259-08f925dbea2b" />
 </p>
 <p>
-Users!!!]
- to ensure the system is ready to receive and process user
-Uncheck "Registration Required" to allow unregistered users to submit tickets.
-Users (Customers): Setting up the customer directory, allowing registration, or importing user data.
-
-Users (Customers): Configuring how end-users or clients can register and interact with the system.
-
+After ensuring the system is ready to receive and process users, we begin to define how end-users or clients can register and interact with the system. Uncheck "Registration Required" to allow unregistered users to submit tickets. We set up the setting up the customer directory, allowing registration, or importing user data.
 </p>
 <br />
 
